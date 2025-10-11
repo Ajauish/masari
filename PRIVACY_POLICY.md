@@ -157,7 +157,6 @@
 إذا كانت لديك أي أسئلة أو مخاوف بشأن سياسة الخصوصية هذه أو ممارساتنا المتعلقة بالبيانات، يرجى الاتصال بنا:
 
 **البريد الإلكتروني:** abdullah@jauish.com
-**واتساب:** [+966 50 384 4445](https://wa.me/966503844445)
 
 ---
 
@@ -331,7 +330,6 @@ The Masari app uses third-party services that have their own privacy policies:
 If you have any questions or concerns about this Privacy Policy or our data practices, please contact us:
 
 **Email:** abdullah@jauish.com
-**WhatsApp:** [+966 50 384 4445](https://wa.me/966503844445)
 
 ---
 
